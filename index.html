@@ -1,9 +1,13 @@
 <!DOCTYPE html>
 <html>
 <body>
+<button onclick="openTabs()">Open 300 Tabs</button>
+
 <script>
-for (let i = 0; i < 300; i++) {
-    window.open("https://example.com?tab=" + i, "_blank");
+function openTabs() {
+    for (let i = 0; i < 300; i++) {
+        window.open("https://example.com?tab=" + i, "_blank");
+    }
 }
 </script>
 </body>
