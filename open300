@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+for (let i = 0; i < 300; i++) {
+    window.open("https://example.com?tab=" + i, "_blank");
+}
+</script>
+</body>
+</html>
